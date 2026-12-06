@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-label="Notion Layout - 把已成文的 Markdown 排版成骨架清晰、视觉有层次、叙事有节奏的 Notion 页面">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-label="VT Notion Layout - 把已成文的 Markdown 排版成骨架清晰、视觉有层次、叙事有节奏的 Notion 页面">
   <rect width="1200" height="360" fill="#1a1a1a"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <!-- 左侧：标题区 -->
-    <text x="72" y="76" font-size="18" fill="#8a8a8a" letter-spacing="1">NOTION LAYOUT</text>
+    <text x="72" y="76" font-size="18" fill="#8a8a8a" letter-spacing="1">VT NOTION LAYOUT</text>
     <text x="72" y="132" font-size="52" font-weight="700" fill="#ffffff">Notion 排版</text>
     <text x="72" y="178" font-size="24" fill="#c8c8c8">把已成文的 Markdown 排成</text>
     <text x="72" y="212" font-size="24" fill="#c8c8c8">骨架清晰 · 层次分明 · 节奏自然</text>

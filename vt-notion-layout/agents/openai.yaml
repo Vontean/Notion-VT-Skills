@@ -1,0 +1,6 @@
+interface:
+  display_name: "VT Notion Layout"
+  short_description: "将已有 Markdown 排版为 Notion 页面"
+  default_prompt: "使用 $vt-notion-layout 将我提供的 Markdown 排版为 Notion 页面。"
+policy:
+  allow_implicit_invocation: false

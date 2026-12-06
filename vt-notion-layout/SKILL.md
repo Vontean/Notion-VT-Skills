@@ -1,5 +1,5 @@
 ---
-name: notion-layout
+name: vt-notion-layout
 description: 把已成文的 Markdown 排版成骨架清晰、视觉有层次、叙事有节奏的 Notion 页面。适用于通过 Notion MCP 创建或更新页面，或在写入前整理标题、段落、Callout、分栏、表格等块级结构。
 ---
 
